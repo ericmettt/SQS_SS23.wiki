@@ -26,8 +26,10 @@ Ein Fokus wird hierbei auf die Tests und Dokumentation im Rahmen der SQS Veranst
 
 | Ziel           |    Beshreibung    |
 |----------------|-------------------|
-| *\<Begriff-1>* | *\<Definition-1>* |
-| *\<Begriff-2*  | *\<Definition-2>* |
+| *\<Security>* | *\<Definition-1>* |
+| *\<Maintainability*  | *\<Definition-2>* |
+| *\<Maintainability*  | *\<Definition-2>* |
+| *\<Maintainability*  | *\<Definition-2>* |
 
 ## Stakeholder
 
