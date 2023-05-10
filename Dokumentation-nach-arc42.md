@@ -1,197 +1,207 @@
-
 # 
 
-**About arc42**
+**Über arc42**
 
-arc42, the template for documentation of software and system
-architecture.
+arc42, das Template zur Dokumentation von Software- und
+Systemarchitekturen.
 
-Template Version 8.2 EN. (based upon AsciiDoc version), January 2023
+Template Version 8.2 DE. (basiert auf AsciiDoc Version), Januar 2023
 
 Created, maintained and © by Dr. Peter Hruschka, Dr. Gernot Starke and
-contributors. See <https://arc42.org>.
+contributors. Siehe <https://arc42.org>.
 
-# Introduction and Goals
+# Einführung und Ziele
 
-## Requirements Overview
+## Aufgabenstellung
 
-## Quality Goals
+## Qualitätsziele
 
-## Stakeholders
+## Stakeholder
 
-| Role/Name   | Contact        | Expectations       |
-|-------------|----------------|--------------------|
-| *\<Role-1>* | *\<Contact-1>* | *\<Expectation-1>* |
-| *\<Role-2>* | *\<Contact-2>* | *\<Expectation-2>* |
+| Rolle        | Kontakt        | Erwartungshaltung |
+|--------------|----------------|-------------------|
+| *\<Rolle-1>* | *\<Kontakt-1>* | *\<Erwartung-1>*  |
+| *\<Rolle-2>* | *\<Kontakt-2>* | *\<Erwartung-2>*  |
 
-# Architecture Constraints
+# Randbedingungen
 
-# System Scope and Context
+# Kontextabgrenzung
 
-## Business Context
+## Fachlicher Kontext
 
-**\<Diagram or Table>**
+**\<Diagramm und/oder Tabelle>**
 
-**\<optionally: Explanation of external domain interfaces>**
+**\<optional: Erläuterung der externen fachlichen Schnittstellen>**
 
-## Technical Context
+## Technischer Kontext
 
-**\<Diagram or Table>**
+**\<Diagramm oder Tabelle>**
 
-**\<optionally: Explanation of technical interfaces>**
+**\<optional: Erläuterung der externen technischen Schnittstellen>**
 
-**\<Mapping Input/Output to Channels>**
+**\<Mapping fachliche auf technische Schnittstellen>**
 
-# Solution Strategy
+# Lösungsstrategie
 
-# Building Block View
+# Bausteinsicht
 
-## Whitebox Overall System
+## Whitebox Gesamtsystem
 
-***\<Overview Diagram>***
+***\<Übersichtsdiagramm>***
 
-Motivation  
-*\<text explanation>*
+Begründung  
+*\<Erläuternder Text>*
 
-Contained Building Blocks  
-*\<Description of contained building block (black boxes)>*
+Enthaltene Bausteine  
+*\<Beschreibung der enthaltenen Bausteine (Blackboxen)>*
 
-Important Interfaces  
-*\<Description of important interfaces>*
+Wichtige Schnittstellen  
+*\<Beschreibung wichtiger Schnittstellen>*
 
-### \<Name black box 1>
+### \<Name Blackbox 1>
 
-*\<Purpose/Responsibility>*
+*\<Zweck/Verantwortung>*
 
-*\<Interface(s)>*
+*\<Schnittstelle(n)>*
 
-*\<(Optional) Quality/Performance Characteristics>*
+*\<(Optional) Qualitäts-/Leistungsmerkmale>*
 
-*\<(Optional) Directory/File Location>*
+*\<(Optional) Ablageort/Datei(en)>*
 
-*\<(Optional) Fulfilled Requirements>*
+*\<(Optional) Erfüllte Anforderungen>*
 
-*\<(optional) Open Issues/Problems/Risks>*
+*\<(optional) Offene Punkte/Probleme/Risiken>*
 
-### \<Name black box 2>
+### \<Name Blackbox 2>
 
-*\<black box template>*
+*\<Blackbox-Template>*
 
-### \<Name black box n>
+### \<Name Blackbox n>
 
-*\<black box template>*
+*\<Blackbox-Template>*
 
-### \<Name interface 1>
-
-…
-
-### \<Name interface m>
-
-## Level 2
-
-### White Box *\<building block 1>*
-
-*\<white box template>*
-
-### White Box *\<building block 2>*
-
-*\<white box template>*
+### \<Name Schnittstelle 1>
 
 …
 
-### White Box *\<building block m>*
+### \<Name Schnittstelle m>
 
-*\<white box template>*
+## Ebene 2
 
-## Level 3
+### Whitebox *\<Baustein 1>*
 
-### White Box \<\_building block x.1\_\>
+*\<Whitebox-Template>*
 
-*\<white box template>*
+### Whitebox *\<Baustein 2>*
 
-### White Box \<\_building block x.2\_\>
-
-*\<white box template>*
-
-### White Box \<\_building block y.1\_\>
-
-*\<white box template>*
-
-# Runtime View
-
-## \<Runtime Scenario 1>
-
--   *\<insert runtime diagram or textual description of the scenario>*
-
--   *\<insert description of the notable aspects of the interactions
-    between the building block instances depicted in this diagram.>*
-
-## \<Runtime Scenario 2>
-
-## …
-
-## \<Runtime Scenario n>
-
-# Deployment View
-
-## Infrastructure Level 1
-
-***\<Overview Diagram>***
-
-Motivation  
-*\<explanation in text form>*
-
-Quality and/or Performance Features  
-*\<explanation in text form>*
-
-Mapping of Building Blocks to Infrastructure  
-*\<description of the mapping>*
-
-## Infrastructure Level 2
-
-### *\<Infrastructure Element 1>*
-
-*\<diagram + explanation>*
-
-### *\<Infrastructure Element 2>*
-
-*\<diagram + explanation>*
+*\<Whitebox-Template>*
 
 …
 
-### *\<Infrastructure Element n>*
+### Whitebox *\<Baustein m>*
 
-*\<diagram + explanation>*
+*\<Whitebox-Template>*
 
-# Cross-cutting Concepts
+## Ebene 3
 
-## *\<Concept 1>*
+### Whitebox \<\_Baustein x.1\_\>
 
-*\<explanation>*
+*\<Whitebox-Template>*
 
-## *\<Concept 2>*
+### Whitebox \<\_Baustein x.2\_\>
 
-*\<explanation>*
+*\<Whitebox-Template>*
+
+### Whitebox \<\_Baustein y.1\_\>
+
+*\<Whitebox-Template>*
+
+# Laufzeitsicht
+
+## *\<Bezeichnung Laufzeitszenario 1>*
+
+-   \<hier Laufzeitdiagramm oder Ablaufbeschreibung einfügen>
+
+-   \<hier Besonderheiten bei dem Zusammenspiel der Bausteine in diesem
+    Szenario erläutern>
+
+## *\<Bezeichnung Laufzeitszenario 2>*
 
 …
 
-## *\<Concept n>*
+## *\<Bezeichnung Laufzeitszenario n>*
 
-*\<explanation>*
+…
 
-# Architecture Decisions
+# Verteilungssicht
 
-# Quality Requirements
+## Infrastruktur Ebene 1
 
-## Quality Tree
+***\<Übersichtsdiagramm>***
 
-## Quality Scenarios
+Begründung  
+*\<Erläuternder Text>*
 
-# Risks and Technical Debts
+Qualitäts- und/oder Leistungsmerkmale  
+*\<Erläuternder Text>*
 
-# Glossary
+Zuordnung von Bausteinen zu Infrastruktur  
+*\<Beschreibung der Zuordnung>*
 
-| Term        | Definition        |
-|-------------|-------------------|
-| *\<Term-1>* | *\<definition-1>* |
-| *\<Term-2>* | *\<definition-2>* |
+## Infrastruktur Ebene 2
+
+### *\<Infrastrukturelement 1>*
+
+*\<Diagramm + Erläuterungen>*
+
+### *\<Infrastrukturelement 2>*
+
+*\<Diagramm + Erläuterungen>*
+
+…
+
+### *\<Infrastrukturelement n>*
+
+*\<Diagramm + Erläuterungen>*
+
+# Querschnittliche Konzepte
+
+## *\<Konzept 1>*
+
+*\<Erklärung>*
+
+## *\<Konzept 2>*
+
+*\<Erklärung>*
+
+…
+
+## *\<Konzept n>*
+
+*\<Erklärung>*
+
+# Architekturentscheidungen
+
+# Qualitätsanforderungen
+
+<div class="formalpara-title">
+
+**Weiterführende Informationen**
+
+</div>
+
+Siehe [Qualitätsanforderungen](https://docs.arc42.org/section-10/) in
+der online-Dokumentation (auf Englisch!).
+
+## Qualitätsbaum
+
+## Qualitätsszenarien
+
+# Risiken und technische Schulden
+
+# Glossar
+
+| Begriff        | Definition        |
+|----------------|-------------------|
+| *\<Begriff-1>* | *\<Definition-1>* |
+| *\<Begriff-2*  | *\<Definition-2>* |
