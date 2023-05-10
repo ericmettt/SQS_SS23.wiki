@@ -14,7 +14,20 @@ contributors. Siehe <https://arc42.org>.
 
 ## Aufgabenstellung
 
+Es soll ein Beispiel Rest Service entwickelt werden. Folgendes soll das Projekt behinhalten.
+* Ein Client
+* Eine Datenbankverbindung
+* Ein Aufruf von einer externen Rest-API und das verwenden der Daten in der Datenbank
+* Damit Verbundene Tests und Dokumentation
+
+Ein Fokus wird hierbei auf die Tests und Dokumentation im Rahmen der SQS Veranstaltung gelegt!
+
 ## Qualitätsziele
+
+| Ziel           |    Beshreibung    |
+|----------------|-------------------|
+| *\<Begriff-1>* | *\<Definition-1>* |
+| *\<Begriff-2*  | *\<Definition-2>* |
 
 ## Stakeholder
 
