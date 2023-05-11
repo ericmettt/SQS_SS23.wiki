@@ -40,10 +40,21 @@ Ein Fokus wird hierbei auf die Tests und Dokumentation im Rahmen der SQS Veranst
 
 # Randbedingungen
 
+| Randbedingung| Beschreibung|
+|--------------|----------------|
+| *Zeit* | *Das Projekt soll bis zum Abgabetermin TBD fertig sein* |
+| *Umfang* | *Eine Datenbank, Rest API, Schnittstelle zu einer online Rest API,  Frontend müssen vorhanden sein* | 
 
 # Kontextabgrenzung
 
 ## Fachlicher Kontext
+
+| Systembaustein| Beschreibung|
+|--------------|----------------|
+| *Frontend* | *React* |
+| *Buissneslogik* | *Springboot* | 
+| *Datenbank* | *MYSQL* | 
+| *Externe Rest API* | *Fruityvice* | 
 
 **\<Diagramm und/oder Tabelle>**
 
