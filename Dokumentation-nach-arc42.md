@@ -28,7 +28,7 @@ Ein Fokus wird hierbei auf die Tests und Dokumentation im Rahmen der SQS Veranst
 |----------------|-------------------|
 | *Security* | *Das System soll gegen die gängigsten Angriffe geschützt sein (OWASP)* |
 | *Maintainability*  | *Das System soll einfach zu warten sein* |
-| *Tests*  | *Das Projekkt soll 90% Test Coverage besitzen* |
+| *Functional suitability*  | *Das Projekkt soll 90% Test Coverage besitzen* |
 
 
 ## Stakeholder
