@@ -54,11 +54,10 @@ Das Demoprojekt hat keine Stakeholder.
 | *Datenbank* | *MYSQL* | 
 | *Externe Rest API* | *Fruityvice* | 
 
-![Kontext](https://github.com/ericmettt/SQS_SS23/assets/108525804/d9c9b866-ec64-4906-aaaa-93f48e1fae71)
+<img src="https://github.com/ericmettt/SQS_SS23/assets/108525804/d9c9b866-ec64-4906-aaaa-93f48e1fae71" alt="Kontext" width="450px" />
 
 
-
-**\<optional: Erläuterung der externen fachlichen Schnittstellen>**
+Das Frontend wird mit React entwickelt und ist verantwortlich für die Benutzeroberfläche und die Interaktionen mit dem Benutzer. Das Backend wird mit Spring Boot entwickelt und enthält die Geschäftslogik und die APIs zur Verarbeitung von Anfragen. Die Datenbank wird mit MySQL verwendet, um Daten dauerhaft zu speichern und abzurufen. Zusätzlich kommuniziert die Applikation mit der externen REST API Fruityvice, um Informationen von dort zu beziehen. Zusammen bilden diese Komponenten das Grundgerüst der klassischen Spring Boot-Applikation.
 
 ## Technischer Kontext
 
