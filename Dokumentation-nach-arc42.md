@@ -54,7 +54,8 @@ Das Demoprojekt hat keine Stakeholder.
 | *Datenbank* | *MYSQL* | 
 | *Externe Rest API* | *Fruityvice* | 
 
-![image info](C:/Users/Eric/Downloads/Kontext.jpg)
+![Kontext](https://github.com/ericmettt/SQS_SS23/assets/108525804/d9c9b866-ec64-4906-aaaa-93f48e1fae71)
+
 
 
 **\<optional: Erläuterung der externen fachlichen Schnittstellen>**
