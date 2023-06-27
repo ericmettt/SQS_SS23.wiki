@@ -27,16 +27,13 @@ Ein Fokus wird hierbei auf die Tests und Dokumentation im Rahmen der SQS Veranst
 | Ziel           |    Beshreibung    |
 |----------------|-------------------|
 | *Security* | *Das System soll gegen die gängigsten Angriffe geschützt sein (OWASP)* |
-| *Maintainability*  | *Das System soll einfach zu warten sein* |
+| *Performance*  | *Das System soll einfach zu warten sein* |
 | *Functional suitability*  | *Das Projekkt soll 90% Test Coverage besitzen* |
 
 
 ## Stakeholder
 
-| Rolle        | Kontakt        | Erwartungshaltung |
-|--------------|----------------|-------------------|
-| *\<Rolle-1>* | *\<Kontakt-1>* | *\<Erwartung-1>*  |
-| *\<Rolle-2>* | *\<Kontakt-2>* | *\<Erwartung-2>*  |
+Das Demoprojekt hat keine Stakeholder.
 
 # Randbedingungen
 
@@ -44,6 +41,7 @@ Ein Fokus wird hierbei auf die Tests und Dokumentation im Rahmen der SQS Veranst
 |--------------|----------------|
 | *Zeit* | *Das Projekt soll bis zum Abgabetermin TBD fertig sein* |
 | *Umfang* | *Eine Datenbank, Rest API, Schnittstelle zu einer online Rest API,  Frontend müssen vorhanden sein* | 
+| *Automatisierung* | *Die meisten Abläufe sollen automatisiert sein* | 
 
 # Kontextabgrenzung
 
@@ -52,11 +50,12 @@ Ein Fokus wird hierbei auf die Tests und Dokumentation im Rahmen der SQS Veranst
 | Systembaustein| Beschreibung|
 |--------------|----------------|
 | *Frontend* | *React* |
-| *Buissneslogik* | *Springboot* | 
+| *Backend* | *Springboot* | 
 | *Datenbank* | *MYSQL* | 
 | *Externe Rest API* | *Fruityvice* | 
 
-**\<Diagramm und/oder Tabelle>**
+![image info]C:/Users/Eric/Downloads/Kontext.jpg)
+
 
 **\<optional: Erläuterung der externen fachlichen Schnittstellen>**
 
