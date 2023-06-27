@@ -54,7 +54,7 @@ Das Demoprojekt hat keine Stakeholder.
 | *Datenbank* | *MYSQL* | 
 | *Externe Rest API* | *Fruityvice* | 
 
-![image info]C:/Users/Eric/Downloads/Kontext.jpg)
+![image info](C:/Users/Eric/Downloads/Kontext.jpg)
 
 
 **\<optional: Erläuterung der externen fachlichen Schnittstellen>**
