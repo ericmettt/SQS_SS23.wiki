@@ -17,7 +17,7 @@ Ein Fokus wird hierbei auf die Tests und Dokumentation im Rahmen der SQS Veranst
 | Ziel           |    Beschreibung    |
 |----------------|-------------------|
 | *Security* | *Das System soll gegen die gängigsten Angriffe geschützt sein (OWASP)* |
-| *Performance*  | *Das System soll einfach zu warten sein* |
+| *Performance*  | *Das System performant bei mehreren Usern sein* |
 | *Functional suitability*  | *Das Projekkt soll 90% Test Coverage besitzen* |
 
 
@@ -29,9 +29,9 @@ Das Demoprojekt hat keine Stakeholder.
 
 | Randbedingung| Beschreibung|
 |--------------|----------------|
-| *Zeit* | *Das Projekt soll bis zum Abgabetermin TBD fertig sein* |
+| *Zeit* | *Das Projekt soll bis zum Abgabetermin 3.Juli 2023 fertig sein* |
 | *Umfang* | *Eine Datenbank, Rest API, Schnittstelle zu einer online Rest API,  Frontend müssen vorhanden sein* | 
-| *Automatisierung* | *Die meisten Abläufe sollen automatisiert sein* | 
+| *Automatisierung* | *Die meisten Test-Abläufe sollen automatisiert sein* | 
 
 # Kontextabgrenzung
 
@@ -139,20 +139,20 @@ Dieser Ablauf verdeutlicht, wie die Komponenten interagieren, um die Benutzersuc
 
 ## Klassendiagramm
 
-<img src="https://github.com/ericmettt/SQS_SS23/assets/108525804/3e420e9e-caf7-4fee-9789-976161ef6a41" alt="Kontext" width="500px" />
+<img src="https://github.com/ericmettt/SQS_SS23/assets/108525804/61bf2b33-5526-4b78-84b8-db9cbc72c4c6" alt="Kontext" width="500px" />
 
 Das vorliegende Diagramm zeigt einen typischen Aufbau einer Spring Boot-Anwendung. Hier ist eine kurze Beschreibung des Diagramms:
 
 Das Diagramm besteht aus verschiedenen Klassen, die typischerweise in einer Spring Boot-Anwendung vorkommen:
-
+### Fruit
 Die Klasse "Fruit" repräsentiert das Domain-Konzept einer Frucht mit Attributen wie "id", "genus", "name" und "family".
-
+### FruitRepository
 Die "FruitRepository"-Klasse stellt das Repository dar, das für den Datenzugriff auf die Frucht-Entität verantwortlich ist. Es enthält Methoden wie "findById" und "findFruitByName" zum Abfragen von Fruchtinformationen sowie "save" zum Speichern von Fruchtinformationen.
-
+### FruitService
 Die "FruitService"-Klasse bietet die Geschäftslogik für die Verarbeitung von Fruchtinformationen. Sie verwendet das "FruitRepository" für den Datenzugriff und verfügt über Methoden wie "getFruitInformation" zum Abrufen von Fruchtinformationen und "saveDetails" zum Speichern von Fruchtinformationen.
-
+### FruitController
 Die "FruitController"-Klasse stellt den REST-Controller dar, der HTTP-Anfragen für die Frucht-Entität behandelt. Sie verwendet den "FruitService", um die entsprechenden Operationen durchzuführen. Es gibt Methoden wie "getFruitInfo" zum Abrufen von Fruchtinformationen, "Home" für den Wurzel-URL-Aufruf und "postDetails" zum Hinzufügen von Fruchtinformationen.
-
+### FruitnewApplication
 Die "FruitnewApplication"-Klasse ist die Hauptklasse der Spring Boot-Anwendung. Sie enthält die "main"-Methode als Einstiegspunkt für das Ausführen der Anwendung.
 
 Das Diagramm verdeutlicht die Abhängigkeiten zwischen den Komponenten einer typischen Spring Boot-Anwendung. Es zeigt, wie der "FruitController" den "FruitService" verwendet, der wiederum das "FruitRepository" nutzt, um auf die Frucht-Daten zuzugreifen. Die "FruitnewApplication"-Klasse bildet den Einstiegspunkt für die Anwendung.
@@ -190,15 +190,21 @@ Es wird Fokus auf die vorhin definierten [Qualitätsziele](#Qualitätsziele) gel
 Siehe [Qualitätsanforderungen](https://docs.arc42.org/section-10/) in
 der online-Dokumentation (auf Englisch!).
 
-| *Security* | *Das System soll gegen die gängigsten Angriffe geschützt sein (OWASP)* |
-| *Performance*  | *Das System soll einfach zu warten sein* |
-| *Functional suitability*  | *Das Projekt soll 90% Test Coverage besitzen* |
-
 ## Security
+<br>
+Durch OWASP Restschnittstellen und Benutzerschnittstelle
+DepndaBot
 
-* Durch OWASP
-* Dependency Bot
-'Performance*
+## Performance 
+
+k6Lasttest
+
+## Functional suitability
+
+wird gemessen durch [sonarcloud](https://sonarcloud.io/project/overview?id=ericmettt_SQS_SS23) 
+
+## Andere Tests 
+
 
 ## Qualitätsbaum
 
