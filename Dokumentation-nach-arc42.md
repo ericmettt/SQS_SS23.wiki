@@ -101,12 +101,15 @@ Die Third-Party-API repräsentiert eine externe API, die von der Anwendung genut
 
 ## Wichtige Schnittstellen  
 
+Die gegebenen Schnittstellen gehen vor einer lokalen Installation aus mit den üblichen verwendeten Ports für Frontend und Backend
+
 | Schnitstelle |    Beshreibung    |    Eigentliche Schnittstelle|
 |----------------|-------------------|-------------------|
 | *Thrid Party API Fruityvice.com* | *REST GET Schnittstelle Für Fruchtinfos*|*https://fruityvice.com/api/fruit/FRUCHTNAME* |
-| *Springboot*  | *Backend Schnittstelle* | |
-| *React*  | *Frontend Schnittstelle* | |
-| *Datenbankschnittstelle*  | ** | |
+| *Springboot*  | *REST GET Schnittstelle für Fruchtinfos* | http://localhost:8080/getFruit |
+| *Springboot*  | *REST POST Schnittstelle für Fruchtinfos* | http://localhost:8080/addFruit |
+| *Springboot*  | *indexpage* | http://localhost:8080/ |
+| *Datenbankschnittstelle*  | Mysql Port| jdbc:mysql://localhost:3306/ |
 
 
 ## Normales Laufzeitszenario 
@@ -130,29 +133,7 @@ Der Ablauf, wie er im vorherigen PlantUML-Diagramm dargestellt ist, lässt sich 
 Dieser Ablauf verdeutlicht, wie die Komponenten interagieren, um die Benutzersuche durchzuführen, die Daten von der Third-Party-API zu beziehen, sie in der Datenbank zu speichern und schließlich die Ergebnisse an React zurückzugeben.
 
 # Verteilungssicht
----
-
-Qualitäts- und/oder Leistungsmerkmale  
-*\<Erläuternder Text>*
-
-Zuordnung von Bausteinen zu Infrastruktur  
-*\<Beschreibung der Zuordnung>*
-
-## Infrastruktur Ebene 2
-
-### *\<Infrastrukturelement 1>*
-
-*\<Diagramm + Erläuterungen>*
-
-### *\<Infrastrukturelement 2>*
-
-*\<Diagramm + Erläuterungen>*
-
-…
-
-### *\<Infrastrukturelement n>*
-
-*\<Diagramm + Erläuterungen>*
+-----------------------
 
 # Querschnittliche Konzepte
 
@@ -174,10 +155,6 @@ Zuordnung von Bausteinen zu Infrastruktur
 
 # Qualitätsanforderungen
 
-<div class="formalpara-title">
-
-**Weiterführende Informationen**
-
 </div>
 
 Siehe [Qualitätsanforderungen](https://docs.arc42.org/section-10/) in
@@ -188,10 +165,3 @@ der online-Dokumentation (auf Englisch!).
 ## Qualitätsszenarien
 
 # Risiken und technische Schulden
-
-# Glossar
-
-| Begriff        | Definition        |
-|----------------|-------------------|
-| *\<Begriff-1>* | *\<Definition-1>* |
-| *\<Begriff-2*  | *\<Definition-2>* |
