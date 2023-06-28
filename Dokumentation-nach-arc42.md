@@ -137,21 +137,47 @@ Dieser Ablauf verdeutlicht, wie die Komponenten interagieren, um die Benutzersuc
 
 # Querschnittliche Konzepte
 
-## *\<Konzept 1>*
+## Klassendiagramm
 
-*\<Erklärung>*
+<img src="https://github.com/ericmettt/SQS_SS23/assets/108525804/3e420e9e-caf7-4fee-9789-976161ef6a41" alt="Kontext" width="500px" />
 
-## *\<Konzept 2>*
+Das vorliegende Diagramm zeigt einen typischen Aufbau einer Spring Boot-Anwendung. Hier ist eine kurze Beschreibung des Diagramms:
 
-*\<Erklärung>*
+Das Diagramm besteht aus verschiedenen Klassen, die typischerweise in einer Spring Boot-Anwendung vorkommen:
 
-…
+Die Klasse "Fruit" repräsentiert das Domain-Konzept einer Frucht mit Attributen wie "id", "genus", "name" und "family".
 
-## *\<Konzept n>*
+Die "FruitRepository"-Klasse stellt das Repository dar, das für den Datenzugriff auf die Frucht-Entität verantwortlich ist. Es enthält Methoden wie "findById" und "findFruitByName" zum Abfragen von Fruchtinformationen sowie "save" zum Speichern von Fruchtinformationen.
 
-*\<Erklärung>*
+Die "FruitService"-Klasse bietet die Geschäftslogik für die Verarbeitung von Fruchtinformationen. Sie verwendet das "FruitRepository" für den Datenzugriff und verfügt über Methoden wie "getFruitInformation" zum Abrufen von Fruchtinformationen und "saveDetails" zum Speichern von Fruchtinformationen.
+
+Die "FruitController"-Klasse stellt den REST-Controller dar, der HTTP-Anfragen für die Frucht-Entität behandelt. Sie verwendet den "FruitService", um die entsprechenden Operationen durchzuführen. Es gibt Methoden wie "getFruitInfo" zum Abrufen von Fruchtinformationen, "Home" für den Wurzel-URL-Aufruf und "postDetails" zum Hinzufügen von Fruchtinformationen.
+
+Die "FruitnewApplication"-Klasse ist die Hauptklasse der Spring Boot-Anwendung. Sie enthält die "main"-Methode als Einstiegspunkt für das Ausführen der Anwendung.
+
+Das Diagramm verdeutlicht die Abhängigkeiten zwischen den Komponenten einer typischen Spring Boot-Anwendung. Es zeigt, wie der "FruitController" den "FruitService" verwendet, der wiederum das "FruitRepository" nutzt, um auf die Frucht-Daten zuzugreifen. Die "FruitnewApplication"-Klasse bildet den Einstiegspunkt für die Anwendung.
+
+## User Experience (UX) Konzept
+
+<img src="https://github.com/ericmettt/SQS_SS23/assets/108525804/ba55d5b3-2f16-4f00-92e4-e5db2475d68e" alt="Kontext" width="1000px" />
+<br>
+Für die Benutzerschnittstelle ist ein einfaches Eingabefeld mit einem dazugehörigen "Submit" Knopf geplant. <br>
+Die Antwort für die Benutzeranfrage wird unter das Suchfeld ausgegeben 
 
 # Architekturentscheidungen
+Im Projekt wurden verschiedene Technologien eingesetzt, die im Folgenden erläutert werden, sowie die Gründe für ihre Auswahl:
+
+### Frontend - React:
+React wurde gewählt, da es eine leistungsstarke und flexible JavaScript-Bibliothek ist, die eine effiziente Entwicklung von benutzerfreundlichen und interaktiven Benutzeroberflächen ermöglicht. Es besteht somit die Möglichkeit das Frontend in der Zukunft trivial auszubauen.
+
+### Backend - Spring Boot:
+Spring Boot wurde gewählt, da es ein robustes und produktivitätssteigerndes Framework für die Entwicklung von Java-basierten Microservices und Webanwendungen ist. Und es wurde schon Erfahrung mit dem Framework in früheren REST-Projekten gesammelt wurde.
+
+### Datenbank - MySQL:
+MySQL wurde gewählt, da es eine weit verbreitete relationale Datenbank mit guter Skalierbarkeit, Performance und Zuverlässigkeit ist. Eigene Erfahrung wurde mit diesen Datenbanksystem schon in Vorgängerprojekten gesammelt.
+
+### Externe REST-API - Fruityvice:
+Die Fruityvice REST-API wurde gewählt, um externe Informationen über Früchte abzurufen. Sie bietet eine einfache und dokumentierte Schnittstelle für den Zugriff auf umfangreiche Daten zu Früchten, die in die Anwendung integriert werden können. Außerdem benötigt diese keinen Key für den Zugriff und ist kostenlos.
 
 # Qualitätsanforderungen
 
