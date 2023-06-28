@@ -181,10 +181,24 @@ Die Fruityvice REST-API wurde gewählt, um externe Informationen über Früchte 
 
 # Qualitätsanforderungen
 
+Es wird Fokus auf die vorhin definierten [Qualitätsziele](#Qualitätsziele) gelegt und, wie diese eingehalten wurden. Aber auch andere vorhin aufgelistetete Qualitätsziele werden durch durchgeführte Tests gegeben. Diese sind auch in diesem Kapitel zu finden
+
 </div>
+#Qualitätsziele
+
 
 Siehe [Qualitätsanforderungen](https://docs.arc42.org/section-10/) in
 der online-Dokumentation (auf Englisch!).
+
+| *Security* | *Das System soll gegen die gängigsten Angriffe geschützt sein (OWASP)* |
+| *Performance*  | *Das System soll einfach zu warten sein* |
+| *Functional suitability*  | *Das Projekt soll 90% Test Coverage besitzen* |
+
+## Security
+
+* Durch OWASP
+* Dependency Bot
+'Performance*
 
 ## Qualitätsbaum
 
