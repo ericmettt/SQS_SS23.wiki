@@ -1,16 +1,6 @@
-# 
-
-**Über arc42**
-
-arc42, das Template zur Dokumentation von Software- und
-Systemarchitekturen.
-
-Template Version 8.2 DE. (basiert auf AsciiDoc Version), Januar 2023
-
-Created, maintained and © by Dr. Peter Hruschka, Dr. Gernot Starke and
-contributors. Siehe <https://arc42.org>.
-
 # Einführung und Ziele
+
+Das vorliegende Dokument beschreibt den Kontext und die Architektur der "Fruchtsuchmaschine" gemäß dem arc42-Template. 
 
 ## Aufgabenstellung
 
@@ -47,13 +37,13 @@ Das Demoprojekt hat keine Stakeholder.
 
 ## Fachlicher Kontext
 
-<img src="https://github.com/ericmettt/SQS_SS23/assets/108525804/251cb897-f3d0-4114-9ec7-9f6c9d262c73" alt="Kontext" width="450px" />
+<img src="https://github.com/ericmettt/SQS_SS23/assets/108525804/fabc38c6-0d46-4a1f-8f50-226ffdba05da" alt="Kontext" width="450px" />
 
 ### Benutzer
 Benutzer gibt die zu suchende Frucht in das Fruchtsuchmaschienen System ein
 
 ### Fruchtsuchmaschiene
-Fruchtsuchmaschienen gibt den Benutzer eine entsprechende Ausgabe
+Frucht-Suchmaschine gibt den Benutzer eine entsprechende Ausgabe
 
 ### Fruityvice
 REST API für Informationen von Früchten
@@ -67,92 +57,57 @@ REST API für Informationen von Früchten
 | *Datenbank* | *MYSQL* | 
 | *Externe Rest API* | *Fruityvice* | 
 
-<img src="https://github.com/ericmettt/SQS_SS23/assets/108525804/719bdb1f-68a3-4407-a3f4-64e491158ab4" alt="Kontext" width="450px" />
+<img src="https://github.com/ericmettt/SQS_SS23/assets/108525804/4799c968-9607-4b60-8af7-b219e80c8f99" alt="Kontext" width="450px" />
+
 
 
 Das Frontend wird mit React entwickelt und ist verantwortlich für die Benutzeroberfläche und die Interaktionen mit dem Benutzer. Das Backend wird mit Spring Boot entwickelt und enthält die Geschäftslogik und die APIs zur Verarbeitung von Anfragen. Die Datenbank wird mit MySQL verwendet, um Daten dauerhaft zu speichern und abzurufen. Zusätzlich kommuniziert die Applikation mit der externen REST API Fruityvice, um Informationen von dort zu beziehen. Zusammen bilden diese Komponenten das Grundgerüst der klassischen Spring Boot-Applikation.
-**\<Diagramm oder Tabelle>**
-
-**\<optional: Erläuterung der externen technischen Schnittstellen>**
-
-**\<Mapping fachliche auf technische Schnittstellen>**
 
 # Lösungsstrategie
+Im Folgenden ist eine Tabelle zu sehen, welche die Qualitätsziele aus Abschnitt ## Qualitätsziele auflistetet und die damit verbundene Lösungsstrategie. 
+In der Details Spalte der Tabelle wird im Detail auf die jeweilige Umsetzung im System eingegangen
+
+| Ziel           |    Beshreibung    |    Details        |
+|----------------|-------------------|-------------------|
+| *Security* | *Das System wird durchgängig mittels OWASP Security Modul getestet*, *Dependencys werden auch mittels Dependabot geupdated* |
+| *Performance*  | *K6-Last wird ausgeführt um die Perfomance zu messen* |
+| *Functional suitability*  | *Die Test Coverage wird mittels Sonarcloud gemessen* |
+
 
 # Bausteinsicht
+Dieser Abschnitt beschreibt die Zerlegung der Applikation in Module.
 
 ## Whitebox Gesamtsystem
 
-***\<Übersichtsdiagramm>***
+<img src="https://github.com/ericmettt/SQS_SS23/assets/108525804/20a9f53f-dc79-4c20-b9d1-85baa9cf86b1" alt="Kontext" width="1000px" />
 
-Begründung  
-*\<Erläuternder Text>*
+Das vorgestellte System basiert auf einer Java-Anwendung mit den Komponenten Spring Boot, MySQL-Datenbank, einem Maven-basierten Build-System, einem React-Frontend und einer Third-Party-API. Hier ist eine kurze Begründung für jedes Element:
 
-Enthaltene Bausteine  
-*\<Beschreibung der enthaltenen Bausteine (Blackboxen)>*
+### Spring Boot
+Spring Boot ist ein Framework für die Entwicklung von Java-Anwendungen, das eine vereinfachte Konfiguration und Integration verschiedener Komponenten bietet. Es erleichtert die Implementierung von Web-Controllern, die Verarbeitung von Anfragen, den Zugriff auf Datenbanken und die Behandlung von Fehlern.
 
-Wichtige Schnittstellen  
-*\<Beschreibung wichtiger Schnittstellen>*
+### MySQL-Datenbank 
+Die MySQL-Datenbank stellt die persistente Speicherlösung für die Anwendung dar. Sie ermöglicht das Speichern, Abrufen und Verwalten von Daten in einer strukturierten Art und Weise. 
 
-### \<Name Blackbox 1>
+### Maven Build-System 
+Maven ist ein Build-Management-Tool für Java-Projekte. Es automatisiert den Build-Prozess, die Abhängigkeitsverwaltung und das Erzeugen von Paketen. Maven ermöglicht es Entwicklern, ihre Projekte einfach zu erstellen, zu konfigurieren und externe Bibliotheken und Ressourcen zu verwalten.
 
-*\<Zweck/Verantwortung>*
+### React-Frontend 
+React ist eine JavaScript-Bibliothek zur Entwicklung von Benutzeroberflächen. Das React-Frontend ist verantwortlich für die Darstellung und Interaktion mit der Benutzeroberfläche der Anwendung.
 
-*\<Schnittstelle(n)>*
+### Third-Party-API
+Die Third-Party-API repräsentiert eine externe API, die von der Anwendung genutzt wird, um Daten zu beziehen. Diese API könnte genutzt werden, um zusätzliche Informationen zu erhalten.
 
-*\<(Optional) Qualitäts-/Leistungsmerkmale>*
 
-*\<(Optional) Ablageort/Datei(en)>*
+##Wichtige Schnittstellen  
 
-*\<(Optional) Erfüllte Anforderungen>*
+| Schnitstelle |    Beshreibung    |    Eigentliche Schnittstelle|
+|----------------|-------------------|-------------------|
+| *Thrid Party API Fruityvice.com* | *REST GET Schnittstelle Für Fruchtinfos*|*https://fruityvice.com/api/fruit/FRUCHTNAME* |
+| *Springboot*  | *Backend Schnittstelle* | |
+| *React*  | *Frontend Schnittstelle* | |
+| *Datenbankschnittstelle*  | ** | |
 
-*\<(optional) Offene Punkte/Probleme/Risiken>*
-
-### \<Name Blackbox 2>
-
-*\<Blackbox-Template>*
-
-### \<Name Blackbox n>
-
-*\<Blackbox-Template>*
-
-### \<Name Schnittstelle 1>
-
-…
-
-### \<Name Schnittstelle m>
-
-## Ebene 2
-
-### Whitebox *\<Baustein 1>*
-
-*\<Whitebox-Template>*
-
-### Whitebox *\<Baustein 2>*
-
-*\<Whitebox-Template>*
-
-…
-
-### Whitebox *\<Baustein m>*
-
-*\<Whitebox-Template>*
-
-## Ebene 3
-
-### Whitebox \<\_Baustein x.1\_\>
-
-*\<Whitebox-Template>*
-
-### Whitebox \<\_Baustein x.2\_\>
-
-*\<Whitebox-Template>*
-
-### Whitebox \<\_Baustein y.1\_\>
-
-*\<Whitebox-Template>*
-
-# Laufzeitsicht
 
 ## *\<Bezeichnung Laufzeitszenario 1>*
 
