@@ -174,7 +174,7 @@ React wurde gewählt, da es eine leistungsstarke und flexible JavaScript-Bibliot
 Spring Boot wurde gewählt, da es ein robustes und produktivitätssteigerndes Framework für die Entwicklung von Java-basierten Microservices und Webanwendungen ist. Und es wurde schon Erfahrung mit dem Framework in früheren REST-Projekten gesammelt wurde.
 
 ### Datenbank - MySQL:
-MySQL wurde gewählt, da es eine weit verbreitete relationale Datenbank mit guter Skalierbarkeit, Performance und Zuverlässigkeit ist. Eigene Erfahrung wurde mit diesen Datenbanksystem schon in Vorgängerprojekten gesammelt.
+MySQL wurde gewählt, da es eine weit verbreitete relationale Datenbank mit guter Skalierbarkeit, Performance und Zuverlässigkeit ist. Eigene Erfahrung wurde mit diesen Datenbanksystem schon in Vorgängerprojekten gesammelt. Zusätzlich zu beachten ist, dass dies eine lokale Datenbank ist, welche installiert werden muss.
 
 ### Externe REST-API - Fruityvice:
 Die Fruityvice REST-API wurde gewählt, um externe Informationen über Früchte abzurufen. Sie bietet eine einfache und dokumentierte Schnittstelle für den Zugriff auf umfangreiche Daten zu Früchten, die in die Anwendung integriert werden können. Außerdem benötigt diese keinen Key für den Zugriff und ist kostenlos.
@@ -197,7 +197,9 @@ DepndaBot
 
 ## Performance 
 
-k6Lasttest
+Durch den Einsatz von k6 für Lasttests können Performance-Qualitätsziele ermittelt und bewertet werden, um sicherzustellen, dass Anwendungen unter erwarteten Lastbedingungen effizient und zuverlässig funktionieren. <br>
+
+In dem Fall dieser Anwendung wird ein k6-Workflow bei jeden push aktiviert, der die REST-API https://fruityvice.com/ bei 3 verschieden GET Anfragen testet. Das Ergebnis wird als Artifakt im Github hochgeladen
 
 ## Functional suitability
 
