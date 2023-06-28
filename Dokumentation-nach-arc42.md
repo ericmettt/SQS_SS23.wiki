@@ -14,7 +14,7 @@ Ein Fokus wird hierbei auf die Tests und Dokumentation im Rahmen der SQS Veranst
 
 ## Qualitätsziele
 
-| Ziel           |    Beshreibung    |
+| Ziel           |    Beschreibung    |
 |----------------|-------------------|
 | *Security* | *Das System soll gegen die gängigsten Angriffe geschützt sein (OWASP)* |
 | *Performance*  | *Das System soll einfach zu warten sein* |
@@ -99,7 +99,7 @@ React ist eine JavaScript-Bibliothek zur Entwicklung von Benutzeroberflächen. D
 Die Third-Party-API repräsentiert eine externe API, die von der Anwendung genutzt wird, um Daten zu beziehen. Diese API könnte genutzt werden, um zusätzliche Informationen zu erhalten.
 
 
-##Wichtige Schnittstellen  
+## Wichtige Schnittstellen  
 
 | Schnitstelle |    Beshreibung    |    Eigentliche Schnittstelle|
 |----------------|-------------------|-------------------|
