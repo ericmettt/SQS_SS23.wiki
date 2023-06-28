@@ -199,7 +199,9 @@ DepndaBot
 
 Durch den Einsatz von k6 für Lasttests können Performance-Qualitätsziele ermittelt und bewertet werden, um sicherzustellen, dass Anwendungen unter erwarteten Lastbedingungen effizient und zuverlässig funktionieren. <br>
 
-In dem Fall dieser Anwendung wird ein k6-Workflow bei jeden push aktiviert, der die REST-API https://fruityvice.com/ bei 3 verschieden GET Anfragen testet. Das Ergebnis wird als Artifakt im Github hochgeladen
+In dem Fall dieser Anwendung wird ein k6-Workflow bei jeden push aktiviert, der die REST-API https://fruityvice.com/ bei 3 verschieden GET Anfragen testet. Das Ergebnis wird als Artefakt im Github hochgeladen. Da dies eine kostenlose API ist, ist diese nicht sehr performant und wird mit "nur" 10 VUs getestet
+
+[K6-Workflow-Artefakt](https://github.com/ericmettt/SQS_SS23/actions/workflows/load-test.yml)
 
 ## Functional suitability
 
