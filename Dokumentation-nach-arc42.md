@@ -109,29 +109,28 @@ Die Third-Party-API repräsentiert eine externe API, die von der Anwendung genut
 | *Datenbankschnittstelle*  | ** | |
 
 
-## *\<Bezeichnung Laufzeitszenario 1>*
+## Normales Laufzeitszenario 
 
--   \<hier Laufzeitdiagramm oder Ablaufbeschreibung einfügen>
+<img src="https://github.com/ericmettt/SQS_SS23/assets/108525804/4ed61920-54b9-4cdc-9b27-96cf6f35a413" alt="Kontext" width="1000px" />
+<br>
+Der Ablauf, wie er im vorherigen PlantUML-Diagramm dargestellt ist, lässt sich wie folgt beschreiben:
 
--   \<hier Besonderheiten bei dem Zusammenspiel der Bausteine in diesem
-    Szenario erläutern>
+1. Der Benutzer (Actor) initiiert eine Suche, indem er in der Benutzeroberfläche (React) eine entsprechende Aktion ausführt.
 
-## *\<Bezeichnung Laufzeitszenario 2>*
+2. React sendet eine Anfrage an die Spring Boot-Anwendung, um die gewünschten Informationen zu erhalten.
 
-…
+3. Spring Boot wiederum kommuniziert mit der Third-Party-API (Fruityvice) und fordert die erforderlichen Daten an.
 
-## *\<Bezeichnung Laufzeitszenario n>*
+4. Die Third-Party-API (Fruityvice) empfängt die Anfrage und sendet die entsprechenden Daten an Spring Boot zurück.
 
-…
+5. Spring Boot speichert die erhaltenen Daten in der MySQL-Datenbank, um sie langfristig zu speichern und zu verwalten.
+
+6. Nachdem die Daten erfolgreich in der Datenbank gespeichert wurden, sendet Spring Boot die Fruchtinformationen als Antwort zurück an React.
+
+Dieser Ablauf verdeutlicht, wie die Komponenten interagieren, um die Benutzersuche durchzuführen, die Daten von der Third-Party-API zu beziehen, sie in der Datenbank zu speichern und schließlich die Ergebnisse an React zurückzugeben.
 
 # Verteilungssicht
-
-## Infrastruktur Ebene 1
-
-***\<Übersichtsdiagramm>***
-
-Begründung  
-*\<Erläuternder Text>*
+---
 
 Qualitäts- und/oder Leistungsmerkmale  
 *\<Erläuternder Text>*
