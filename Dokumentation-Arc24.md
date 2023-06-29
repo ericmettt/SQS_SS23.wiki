@@ -133,7 +133,8 @@ Der Ablauf, wie er im vorherigen PlantUML-Diagramm dargestellt ist, lässt sich 
 Dieser Ablauf verdeutlicht, wie die Komponenten interagieren, um die Benutzersuche durchzuführen, die Daten von der Third-Party-API zu beziehen, sie in der Datenbank zu speichern und schließlich die Ergebnisse an React zurückzugeben.
 
 # Verteilungssicht
------------------------
+
+In dieser Doku ist keine Verteilungssicht implementiert, da um ein einfaches Beispiel handelt, die keine komplexen Verteilungsszenarien erfordert.
 
 # Querschnittliche Konzepte
 
@@ -214,9 +215,17 @@ In dem Fall dieser Anwendung wird ein k6-Workflow bei jeden push aktiviert, der 
 
 ## Functional suitability
 
-wird gemessen durch [sonarcloud](https://sonarcloud.io/project/overview?id=ericmettt_SQS_SS23) 
+### Automatisierte Test + Coverage + Static Code Analyse
 
-## Andere Tests 
+[Sonarcloud](https://sonarcloud.io/project/overview?id=ericmettt_SQS_SS23) 
+
+### Manuelle Tests
+
+Hier sind Tests zu finden, welche zu umständlich zu implementieren wären und deshalb manuell ausgeführt worden sind
+
+#### Integrationstest
+
+#### End2EndTest mit Selenium
 
 
 ## Qualitätsbaum
