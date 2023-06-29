@@ -191,9 +191,18 @@ Siehe [Qualitätsanforderungen](https://docs.arc42.org/section-10/) in
 der online-Dokumentation (auf Englisch!).
 
 ## Security
-<br>
-Durch OWASP Restschnittstellen und Benutzerschnittstelle
-DepndaBot
+
+### OWASP-ZAP
+
+OWASP-ZAP wird verwendet, um das System auf potenzielle Sicherheitslücken und Schwachstellen zu testen und zu überprüfen. Dadurch wird die Sicherheit des Systems verbessert und mögliche Angriffspunkte können identifiziert werden. Da Docker-Expertise fehlte, um diesen Workflow in ein Github-Action zu integrieren wurde OWASP-ZAP lokal ausgeführt.
+ 
+#### Benutzerschnittstelle
+ 
+#### Restschnittstellen
+
+### Dependabot
+
+Der Dependabot-Workflow sichert die Aktualisierung von Abhängigkeiten in diesem GitHub-Repository. Wenn der Dependabot-Workflow veraltete oder unsichere Abhängigkeiten findet, erstellt er automatisch einen [PullRequest](https://github.com/ericmettt/SQS_SS23/pulls?q=is%3Apr+is%3Aclosed), um die Abhängigkeiten zu aktualisieren. 
 
 ## Performance 
 
@@ -201,7 +210,7 @@ Durch den Einsatz von k6 für Lasttests können Performance-Qualitätsziele ermi
 
 In dem Fall dieser Anwendung wird ein k6-Workflow bei jeden push aktiviert, der die REST-API https://fruityvice.com/ bei 3 verschieden GET Anfragen testet. Das Ergebnis wird als Artefakt im Github hochgeladen. Da dies eine kostenlose API ist, ist diese nicht sehr performant und wird mit "nur" 5 VUs getestet
 
-[K6-Workflow-Artefakt](https://github.com/ericmettt/SQS_SS23/actions/workflows/load-test.yml)
+[K6-Workflow-Artefakt](https://github.com/ericmettt/SQS_SS23/actions/workflows/k6load-test.yml)
 
 ## Functional suitability
 
