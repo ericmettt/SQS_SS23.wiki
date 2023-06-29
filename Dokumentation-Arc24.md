@@ -192,6 +192,8 @@ Es wird Fokus auf die vorhin definierten [Qualitätsziele](#Qualitätsziele) gel
 ### OWASP-ZAP
 
 OWASP-ZAP wird verwendet, um das System auf potenzielle Sicherheitslücken und Schwachstellen zu testen und zu überprüfen. Dadurch wird die Sicherheit des Systems verbessert und mögliche Angriffspunkte können identifiziert werden. Da Docker-Expertise fehlte, um diesen Workflow in ein Github-Action zu integrieren wurde OWASP-ZAP lokal ausgeführt.
+
+Im Folgenden werden auf die einzelnen Alerts eingeganen und wie sie behoben wurden sind:
  
 #### Benutzerschnittstelle
 REACT FRONTEND
@@ -218,7 +220,13 @@ Im Server mit folgenden behohben:
 		return serverFactory -> serverFactory.setServerHeader("");
 	}
 
+X-Content-Type-Options Header Missing
 
+@Bean
+	public WebServerFactoryCustomizer<ConfigurableServletWebServerFactory> contentTypeOptionsCustomizer() {
+		return serverFactory -> serverFactory.addInitializers(servletContext -> {
+			servletContext.setInitParameter("X-Content-Type-Options", "nosniff");
+		});
 
 #### Restschnittstellen
 
