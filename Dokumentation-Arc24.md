@@ -30,7 +30,7 @@ Das Demoprojekt hat keine Stakeholder.
 | Randbedingung| Beschreibung|
 |--------------|----------------|
 | *Zeit* | *Das Projekt soll bis zum Abgabetermin 3.Juli 2023 fertig sein* |
-| *Umfang* | *Eine Datenbank, Rest API, Schnittstelle zu einer online Rest API,  Frontend müssen vorhanden sein* | 
+| *Umfang* | *Eine Datenbank, Rest API, Schnittstelle zu einer online Rest API,  Frontend und Dokumentation nach Arc24 müssen vorhanden sein* | 
 | *Automatisierung* | *Die meisten Test-Abläufe sollen automatisiert sein* | 
 
 # Kontextabgrenzung
@@ -182,14 +182,10 @@ Die Fruityvice REST-API wurde gewählt, um externe Informationen über Früchte 
 
 # Qualitätsanforderungen
 
-Es wird Fokus auf die vorhin definierten [Qualitätsziele](#Qualitätsziele) gelegt und, wie diese eingehalten wurden. Aber auch andere vorhin aufgelistetete Qualitätsziele werden durch durchgeführte Tests gegeben. Diese sind auch in diesem Kapitel zu finden
+Es wird Fokus auf die vorhin definierten [Qualitätsziele](#Qualitätsziele) gelegt und, wie diese eingehalten wurden. Aber auch andere vorhin aufgelistetete Qualitätsziele werden durch durchgeführte Tests gegeben. Diese sind auch in diesem Kapitel zu finden.
 
 </div>
-#Qualitätsziele
 
-
-Siehe [Qualitätsanforderungen](https://docs.arc42.org/section-10/) in
-der online-Dokumentation (auf Englisch!).
 
 ## Security
 
@@ -215,9 +211,15 @@ In dem Fall dieser Anwendung wird ein k6-Workflow bei jeden push aktiviert, der 
 
 ## Functional suitability
 
-### Automatisierte Test + Coverage + Static Code Analyse
+### Automatisierte TestCoverage + Static Code Analyse
+
+SonarCloud ist eine Plattform zur automatisierten statischen Codeanalyse, die Entwicklern detaillierte Berichte über Codequalität, Fehler und Schwachstellen liefert. Die Testabdeckung und andere Felder wie "Code Smells" werden hierbei auch gemessen.
 
 [Sonarcloud](https://sonarcloud.io/project/overview?id=ericmettt_SQS_SS23) 
+
+### Frontend Tests
+
+React
 
 ### Manuelle Tests
 
@@ -225,8 +227,9 @@ Hier sind Tests zu finden, welche zu umständlich zu implementieren wären und d
 
 #### Integrationstest
 
-#### End2EndTest mit Selenium
+#### End-to-EndTest mit Selenium
 
+Um die End-to-End-Tests lokal durchzuführen, wird Selenium kombiniert mit Junit verwendet. Es ist erforderlich, den Webdriver für die entsprechende Browser-Version zu installieren.
 
 ## Qualitätsbaum
 
