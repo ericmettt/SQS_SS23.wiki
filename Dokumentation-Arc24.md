@@ -254,7 +254,7 @@ SonarCloud ist eine Plattform zur automatisierten statischen Codeanalyse, die En
 
 ### Frontend Tests
 
-React
+Ein Simpler [React-Test](https://github.com/ericmettt/SQS_SS23/blob/main/frontend/sqs-fruit-frontend/src/tests/Fruit.test.js) mit testing-library/react wird durchgeführt, welcher die Render der einzelnen Komponenten bestätigt
 
 ### Manuelle Tests
 
