@@ -281,7 +281,14 @@ Die Benutzer-Oberfläche der Suchmachiene soll den Standard entsprechen und intu
 
 Das System soll eine hohe Uptime haben(sowei es die Thrid-Party-API zulässt)
 
-
-
-
 # Risiken und technische Schulden
+
+## Containerization
+
+Die Containerisierung ermöglicht es, die Entwicklungsumgebung, einschließlich aller Abhängigkeiten und Konfigurationen, in einem einzigen Paket zu kapseln. Dadurch können Entwickler die Anwendung problemlos auf verschiedenen Systemen und Plattformen ausführen, ohne sich um Kompatibilitätsprobleme kümmern zu müssen. GitHub Actions kann dann genutzt werden, um die nocht nicht automatisierten Tests auf diesen containerisierten Umgebungen auszuführen.
+
+
+## Deployment
+
+Deployment in eine online Umgebung momentan schwer, da eine lokale Datenbank verwendet wird.
+Um das Deployment zu erleichtern, könnte eine mögliche Lösung darin bestehen, die lokale Datenbank durch eine cloudbasierte Datenbank zu ersetzen. Dies ermöglicht eine einfachere Skalierbarkeit und Zugänglichkeit der Daten von überall aus. Es ist jedoch wichtig, eine sorgfältige Migration und Anpassung des Codes durchzuführen, um einen reibungslosen Übergang zu gewährleisten.
