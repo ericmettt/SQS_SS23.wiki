@@ -262,6 +262,9 @@ Hier sind Tests zu finden, welche zu umständlich zu implementieren wären und d
 
 #### Integrationstest
 
+[Integrationstests](https://github.com/ericmettt/SQS_SS23/blob/main/src/test/java/fruitnew/integrationstest/IntegrationsTest.java), welche die echte Datenbank oder Rest Endpunkte brauchen können momentan nicht automatisiert werden. Die Tests werden mithilfe von RestAssured durchgeführt.
+
+
 #### End-to-EndTest mit Selenium
 
 Um die End-to-End-Tests lokal durchzuführen, wird Selenium kombiniert mit Junit verwendet. Es ist erforderlich, den Webdriver für die entsprechende Browser-Version zu installieren.
