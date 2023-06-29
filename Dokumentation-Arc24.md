@@ -194,7 +194,32 @@ Es wird Fokus auf die vorhin definierten [Qualitätsziele](#Qualitätsziele) gel
 OWASP-ZAP wird verwendet, um das System auf potenzielle Sicherheitslücken und Schwachstellen zu testen und zu überprüfen. Dadurch wird die Sicherheit des Systems verbessert und mögliche Angriffspunkte können identifiziert werden. Da Docker-Expertise fehlte, um diesen Workflow in ein Github-Action zu integrieren wurde OWASP-ZAP lokal ausgeführt.
  
 #### Benutzerschnittstelle
- 
+REACT FRONTEND
+CSP nachträglich gesetzt:   <meta
+    http-equiv="Content-Security-Policy"
+    content={`
+      default-src 'self' http://localhost:*;
+      script-src 'self';
+      style-src 'self' 'unsafe-inline';
+      img-src 'self' ;
+      media-src 'self' ;
+      frame-ancestors 'none';
+    `}
+  />
+frame-ancestors 'none'; ist hierbei auch der "Anti-clickjacking Header"
+
+Crossorigin ist erlaubt, da die Anwendung lokal ausgeführt wird.
+
+Server Leaks Information via "X-Powered-By" HTTP Response Header Field(s)
+Im Server mit folgenden behohben:
+
+@Bean
+	public WebServerFactoryCustomizer<ConfigurableServletWebServerFactory> webServerFactoryCustomizer() {
+		return serverFactory -> serverFactory.setServerHeader("");
+	}
+
+
+
 #### Restschnittstellen
 
 ### Dependabot
