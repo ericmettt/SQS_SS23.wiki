@@ -193,6 +193,8 @@ Es wird Fokus auf die vorhin definierten [Qualitätsziele](#Qualitätsziele) gel
 
 OWASP-ZAP wird verwendet, um das System auf potenzielle Sicherheitslücken und Schwachstellen zu testen und zu überprüfen. Dadurch wird die Sicherheit des Systems verbessert und mögliche Angriffspunkte können identifiziert werden. Da Docker-Expertise fehlte, um diesen Workflow in ein Github-Action zu integrieren wurde OWASP-ZAP lokal ausgeführt.
 
+[OWASP-Zap Report](https://github.com/ericmettt/SQS_SS23/blob/main/Documents/2023-06-29-ZAP-Report-.html)
+
 Im Folgenden werden auf die einzelnen Alerts eingeganen und wie sie behoben wurden sind:
  
 #### Benutzerschnittstelle
@@ -212,15 +214,15 @@ frame-ancestors 'none'; ist hierbei auch der "Anti-clickjacking Header"
 
 Crossorigin ist erlaubt, da die Anwendung lokal ausgeführt wird.
 
-Server Leaks Information via "X-Powered-By" HTTP Response Header Field(s)
-Im Server mit folgenden behohben:
+#### Server Leaks Information via "X-Powered-By" HTTP Response Header Field(s)
+Im Server mit folgenden behoben:
 
 @Bean
 	public WebServerFactoryCustomizer<ConfigurableServletWebServerFactory> webServerFactoryCustomizer() {
 		return serverFactory -> serverFactory.setServerHeader("");
 	}
 
-X-Content-Type-Options Header Missing
+#### X-Content-Type-Options Header Missing
 
 @Bean
 	public WebServerFactoryCustomizer<ConfigurableServletWebServerFactory> contentTypeOptionsCustomizer() {
@@ -232,7 +234,7 @@ X-Content-Type-Options Header Missing
 
 ### Dependabot
 
-Der Dependabot-Workflow sichert die Aktualisierung von Abhängigkeiten in diesem GitHub-Repository. Wenn der Dependabot-Workflow veraltete oder unsichere Abhängigkeiten findet, erstellt er automatisch einen [PullRequest](https://github.com/ericmettt/SQS_SS23/pulls?q=is%3Apr+is%3Aclosed), um die Abhängigkeiten zu aktualisieren. 
+Der Dependabot-Workflow sichert die Aktualisierung von Abhängigkeiten in diesem GitHub-Repository. Wenn der Dependabot-Workflow veraltete oder unsichere Abhängigkeiten findet, erstellt er automatisch einen [PullRequest](https://github.com/ericmettt/SQS_SS23/pulls?q=is%3Apr+is%3Aclosed), um die Abhängigkeiten zu aktualisieren. Aktuell ist dieser Vorgang wöchentlich kann aber beliebig geändert werden.
 
 ## Performance 
 
@@ -264,8 +266,22 @@ Hier sind Tests zu finden, welche zu umständlich zu implementieren wären und d
 
 Um die End-to-End-Tests lokal durchzuführen, wird Selenium kombiniert mit Junit verwendet. Es ist erforderlich, den Webdriver für die entsprechende Browser-Version zu installieren.
 
-## Qualitätsbaum
 
 ## Qualitätsszenarien
+
+### Responsetime
+
+Die Responsezeit soll 1 Sekekunde oder geringer betragen. Die Antwortzeit derFruchtsuchmaschine kann mit dem K6-Tool gemessen werden, 
+
+### Leicht bedienbar
+
+Die Benutzer-Oberfläche der Suchmachiene soll den Standard entsprechen und intuitiv sein
+
+### Zuverlässig
+
+Das System soll eine hohe Uptime haben(sowei es die Thrid-Party-API zulässt)
+
+
+
 
 # Risiken und technische Schulden
