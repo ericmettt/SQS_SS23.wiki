@@ -232,6 +232,10 @@ Im Server mit folgenden behoben:
 
 #### Restschnittstellen
 
+#### X-Content-Type-Options Header Missing
+
+[Siehe](https://github.com/ericmettt/SQS_SS23/wiki/Dokumentation-Arc24/_edit#x-content-type-options-header-missing)
+
 ### Dependabot
 
 Der Dependabot-Workflow sichert die Aktualisierung von Abhängigkeiten in diesem GitHub-Repository. Wenn der Dependabot-Workflow veraltete oder unsichere Abhängigkeiten findet, erstellt er automatisch einen [PullRequest](https://github.com/ericmettt/SQS_SS23/pulls?q=is%3Apr+is%3Aclosed), um die Abhängigkeiten zu aktualisieren. Aktuell ist dieser Vorgang wöchentlich kann aber beliebig geändert werden.
@@ -295,3 +299,7 @@ Die Containerisierung ermöglicht es, die Entwicklungsumgebung, einschließlich 
 
 Deployment in eine online Umgebung momentan schwer, da eine lokale Datenbank verwendet wird.
 Um das Deployment zu erleichtern, könnte eine mögliche Lösung darin bestehen, die lokale Datenbank durch eine cloudbasierte Datenbank zu ersetzen. Dies ermöglicht eine einfachere Skalierbarkeit und Zugänglichkeit der Daten von überall aus. Es ist jedoch wichtig, eine sorgfältige Migration und Anpassung des Codes durchzuführen, um einen reibungslosen Übergang zu gewährleisten.
+
+## CORS
+
+Das Projekt ist für die lokale Entwicklung konfiguriert und verwendet die Annotation @CrossOrigin mit der Einstellung origins = {"*"}. Diese Konfiguration ermöglicht den Zugriff auf die RESTful-API von allen Ursprüngen (d.h. von beliebigen Domains oder IPs) während der lokalen Entwicklung. In einer produktiven Umgebung sollten die erlaubten Ursprünge von CORS auf spezifische Domains beschränkt werden, um potenzielle Sicherheitsrisiken zu vermeiden.
