@@ -240,6 +240,10 @@ Im Server mit folgenden behoben:
 
 Der Dependabot-Workflow sichert die Aktualisierung von Abhängigkeiten in diesem GitHub-Repository. Wenn der Dependabot-Workflow veraltete oder unsichere Abhängigkeiten findet, erstellt er automatisch einen [PullRequest](https://github.com/ericmettt/SQS_SS23/pulls?q=is%3Apr+is%3Aclosed), um die Abhängigkeiten zu aktualisieren. Aktuell ist dieser Vorgang wöchentlich kann aber beliebig geändert werden.
 
+### Github eingebautes secret Scanning
+
+Das Project verwendet ein integriertes [Secret Scanning](https://docs.github.com/en/enterprise-cloud@latest/code-security/secret-scanning/about-secret-scanning#about-secret-scanning-for-partner-patterns), das automatisch nach sensiblen Informationen sucht, und blockiert Commits, die solche Secrets enthalten.
+
 ## Performance 
 
 Durch den Einsatz von k6 für Lasttests können Performance-Qualitätsziele ermittelt und bewertet werden, um sicherzustellen, dass Anwendungen unter erwarteten Lastbedingungen effizient und zuverlässig funktionieren. <br>
@@ -268,10 +272,13 @@ Hier sind Tests zu finden, welche zu umständlich zu implementieren wären und d
 
 [Integrationstests](https://github.com/ericmettt/SQS_SS23/blob/main/src/test/java/fruitnew/integrationstest/IntegrationsTest.java), welche die echte Datenbank oder Rest Endpunkte brauchen können momentan nicht automatisiert werden. Die Tests werden mithilfe von RestAssured durchgeführt.
 
-
 #### End-to-EndTest mit Selenium
 
 Um die End-to-End-Tests lokal durchzuführen, wird Selenium kombiniert mit Junit verwendet. Es ist erforderlich, den Webdriver für die entsprechende Browser-Version zu installieren.
+
+### Commit-Abstimmung
+
+Um einen Commit auf den main branch zu ermöglichen, ist die Zustimmung von der Mehrheit erforderlich.
 
 
 ## Qualitätsszenarien
